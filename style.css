@@ -1,0 +1,28 @@
+/* RESET BODY */
+body {
+  margin: 0;
+  padding: 0;
+}
+
+/* HOME SECTION */
+#home {
+  margin: 0;
+  padding: 0;
+}
+
+/* NAVBAR DI ATAS SLIDER */
+.navbar {
+  background: rgba(0,0,0,0.6); /* biar keliatan di atas foto */
+}
+
+/* SLIDER FULL SCREEN */
+#homeCarousel,
+#homeCarousel .carousel-inner,
+#homeCarousel .carousel-item,
+#homeCarousel .carousel-item img {
+  height: 100vh;
+}
+
+#homeCarousel .carousel-item img {
+  object-fit: cover;
+}
